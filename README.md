@@ -1,6 +1,6 @@
 # Mohamed Ait Lahssain
 
-**Data Scientist** · Machine learning appliqué au football · Tanger, Maroc
+**Data Scientist** · Machine learning appliqué au football ·
 
 Titulaire d'un master en systèmes d'information décisionnels, je travaille sur l'**analyse de données** et le **machine learning**, avec un intérêt particulier pour le football : profilage des joueurs, analyse des performances et prévention des blessures. J'exerce aujourd'hui comme administrateur informatique et je conçois des solutions numériques pour mon établissement.
 
